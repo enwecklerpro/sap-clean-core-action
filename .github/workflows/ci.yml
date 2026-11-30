@@ -1,0 +1,28 @@
+name: CI & Live Action Smoke Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run unit tests
+        run: npm test
+      - name: Run Clean Core Action against example ABAP class
+        id: cleancore
+        uses: ./
+        with:
+          path: examples
+          min-clean-core-score: '0'
+      - name: Print outputs
+        run: |
+          echo "Score: ${{ steps.cleancore.outputs.clean-core-percent }}%"
+          echo "Checked: ${{ steps.cleancore.outputs.total-checked }}"
+          echo "Report: ${{ steps.cleancore.outputs.report-url }}"

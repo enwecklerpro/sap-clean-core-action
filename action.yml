@@ -1,0 +1,54 @@
+name: 'SAP S/4HANA Clean Core Check'
+description: 'Scan ABAP / abapGit code or object lists against the official SAP Cloudification Repository for Clean Core compliance and cloud successors.'
+author: 'Taha Khattari (ERP Preflight)'
+branding:
+  icon: 'shield'
+  color: 'blue'
+
+inputs:
+  path:
+    description: 'Directory or file to scan for SAP object references (ABAP, CDS, BDEF, or TXT/CSV object lists).'
+    required: false
+    default: '.'
+  objects-file:
+    description: 'Optional explicit TXT/CSV file containing SAP object names (one per line or comma-separated).'
+    required: false
+    default: ''
+  min-clean-core-score:
+    description: 'Minimum Clean Core percentage (0–100) required to pass the check. Set to 0 for report-only mode.'
+    required: false
+    default: '0'
+  fail-on-unreleased:
+    description: 'Fail the workflow step if any scanned SAP object is not released for ABAP Cloud (true/false).'
+    required: false
+    default: 'false'
+  max-objects:
+    description: 'Maximum number of unique SAP objects to evaluate per run (1–50).'
+    required: false
+    default: '50'
+  api-url:
+    description: 'ERP Preflight API base URL.'
+    required: false
+    default: 'https://api.erppreflight.com'
+  app-url:
+    description: 'ERP Preflight web app base URL for report and object links.'
+    required: false
+    default: 'https://erppreflight.com'
+
+outputs:
+  clean-core-percent:
+    description: 'Aggregate Clean Core percentage (0–100) across checked SAP objects.'
+  total-checked:
+    description: 'Total number of SAP objects evaluated.'
+  released-count:
+    description: 'Number of objects officially released for ABAP Cloud (Tier 1).'
+  successor-available-count:
+    description: 'Number of unreleased/deprecated objects with an official SAP cloud successor.'
+  not-released-count:
+    description: 'Number of objects not released with no published successor.'
+  report-url:
+    description: 'Direct link to view the batch in the ERP Preflight Bulk Clean Core Checker.'
+
+runs:
+  using: 'node20'
+  main: 'src/index.mjs'

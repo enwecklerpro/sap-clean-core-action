@@ -1,0 +1,26 @@
+{
+  "name": "sap-clean-core-action",
+  "version": "1.0.0",
+  "description": "Free GitHub Action to check ABAP / abapGit repositories against the official SAP Cloudification Repository for S/4HANA Clean Core & ABAP Cloud compliance.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "sap",
+    "s4hana",
+    "abap",
+    "abap-cloud",
+    "clean-core",
+    "abapgit",
+    "github-action",
+    "sap-cloudification-repository"
+  ],
+  "license": "MIT",
+  "homepage": "https://erppreflight.com/en/tools/clean-core-lookup",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/enwecklerpro/sap-clean-core-action.git"
+  }
+}
