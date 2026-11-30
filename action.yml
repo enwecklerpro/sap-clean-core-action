@@ -1,5 +1,5 @@
 name: 'SAP S/4HANA Clean Core Check'
-description: 'Scan ABAP / abapGit code or object lists against the official SAP Cloudification Repository for Clean Core compliance and cloud successors.'
+description: 'Check ABAP/abapGit code or object lists against the official SAP Cloudification Repository for Clean Core & successors.'
 author: 'Taha Khattari (ERP Preflight)'
 branding:
   icon: 'shield'
