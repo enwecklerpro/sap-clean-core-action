@@ -1,5 +1,7 @@
 # SAP S/4HANA Clean Core Check — GitHub Action
 
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-v1.0.0-blue?logo=github)](https://github.com/marketplace/actions/sap-s-4hana-clean-core-check)
+
 [![SAP Clean Core: MARA](https://erppreflight.com/api/badge/clean-core/mara.svg)](https://erppreflight.com/en/sap/clean-core/mara)
 [![SAP Clean Core: BAPI_BILLINGDOC_GETDETAIL](https://erppreflight.com/api/badge/clean-core/bapi-billingdoc-getdetail.svg)](https://erppreflight.com/en/sap/clean-core/bapi-billingdoc-getdetail)
 [![SAP Clean Core: I_PRODUCTTP_2](https://erppreflight.com/api/badge/clean-core/i-producttp-2.svg)](https://erppreflight.com/en/sap/clean-core/i-producttp-2)
@@ -101,7 +103,7 @@ This free Action checks up to 50 SAP object references against the SAP Cloudific
 - **[Try the Free Bulk Clean Core Checker (Web)](https://erppreflight.com/en/tools/clean-core-lookup#bulk-check)**
 - **[View a Sample Preflight Audit Report (HTML/PDF)](https://api.erppreflight.com/api/v1/public/tools/sample-report?locale=en)**
 - **[Full CI/CD Integration Guide (CLI, GitHub Actions, GitLab CI)](https://erppreflight.com/en/docs/ci-integration)**
-- **[SAP S/4HANA Clean Core & Cloud Successor Cheatsheet](https://github.com/enwecklerpro/sap-s4hana-clean-core-cheatsheet)**
+- **[SAP S/4HANA Clean Core & Cloud Successor Cheatsheet (66 objects)](https://github.com/enwecklerpro/sap-s4hana-clean-core-cheatsheet)**
 
 ---
 
